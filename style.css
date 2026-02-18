@@ -1,0 +1,23 @@
+body {
+    margin-top: 50px;
+    font-family: Arial;
+}
+
+form {
+    margin-bottom: 15px;
+}
+
+input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#message {
+    font-weight: bold;
+}
